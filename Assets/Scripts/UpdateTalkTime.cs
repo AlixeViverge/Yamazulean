@@ -15,11 +15,11 @@ public class UpdateTalkTime : MonoBehaviour
 
     void UpdateValue(string value)
     {
-        if (int.TryParse(value, out int talkTime))
+        if (float.TryParse(value, out float talkTime))
         {
             valueTalkTime.text = talkTime + " secondes";
 
-            int mid = talkTime / 2;
+            float mid = talkTime / 2;
             valueMidTalkTime.text = mid + " secondes";
         }
     }
